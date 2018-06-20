@@ -6,8 +6,8 @@ StringArray Task = {Id, date, creator, description, name ,importance, asignee}
 StringArray PRoject = {Id, date, creator, description, name ,deadline}
 
 ## Importance Grade:
-Very high
-High 
-Medium
-Low 
-Very low
+1Very high
+2High 
+3Medium
+4Low 
+5Very low
