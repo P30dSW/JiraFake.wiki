@@ -1,9 +1,9 @@
 Welcome to the JiraFake wiki!
 
-## # ## Dokumentierung der View:
+## Dokumentierung der View:
 Erfassen von StringArray Task und Project
-StringArray Task = 
-StringArray PRoject =
+StringArray Task = {Id, date, creator, description, name ,importance, asignee}
+StringArray PRoject = {Id, date, creator, description, name ,deadline}
 
 ## Importance Grade:
 Very high
