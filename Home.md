@@ -11,3 +11,6 @@ StringArray PRoject = {Id, date, creator, description, name ,deadline}
 3Medium
 4Low 
 5Very low
+
+## Id of Mediums:
+- All Medium are given the ID of 1 on the View Layer
